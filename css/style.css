@@ -1,0 +1,363 @@
+
+:root{
+    --color-brand: #FFCC00;
+    --color-brand-dark: #CAA100;
+    --color-brand-light:#FFE990;
+    --text: #DDDDDD;
+    --dark: #14141B;
+
+    --font-primary: "Inter", sans-serif;
+    --font-accent: "Teko", sans-serif;
+
+    --space-sm: 24px;
+    --space-lg: 128px;
+}
+
+
+/*Reset*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--dark);
+    font-family: var(--font-primary)
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: #ffffff;
+    font-family: var(--font-accent);
+    text-transform: uppercase;
+    line-height: 90%;/*altura da linha*/
+}
+
+h2{
+    font-size: 48px;
+}
+
+p{
+    color: #DDDDDD;
+    line-height: 130%;
+    margin-top: 18px;
+    margin-bottom: 18px;
+}
+
+.header{
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);/*aplica o efeito de "borrado"*/
+    padding-top: var(--space-sm);
+    padding-bottom: var(--space-sm);
+    border-top:solid 3px var(--color-brand);
+
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+/*Formatando o container que está dentro do header*/
+.header .container{
+    display: flex;
+    align-items: center;/*alinhamento vertical*/
+    justify-content: space-between;
+}
+
+/*Todos os containers*/
+.container{
+    width: 98%;
+    max-width: 1116px;
+    /*margin-left: auto;
+    margin-right: auto;*/
+    margin: 0 auto;/*vertical(top/bottom) horizontal (left/right)*/
+    
+}
+
+.menu{
+    display: flex;
+    column-gap: 100px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: var(--font-accent);
+    font-size: 18px;
+}
+
+/*ao passar o mouse nos links do menu*/
+.menu a:hover{
+    color: var(--color-brand);
+}
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/bg_hero.webp);
+    background-size: cover;
+    background-position: right center;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero span{
+    color: var(--color-brand);
+    font-size: 20px;
+}
+
+
+.hero h1{
+    font-size: 112px;
+    margin-top: 12px;
+}
+
+.hero p{
+    color: var(--text);
+    font-size: 20px;
+    max-width: 832px;
+    margin-bottom: var(--space-sm);
+}
+
+.hero .container{
+    margin-top: 100px;
+}
+
+.btn {
+    text-decoration: none;
+    background-image: linear-gradient(to right, var(--color-brand), var(--color-brand-dark));
+    /*border: solid 1px #FFCC00;*/
+    color: var(--dark);
+    padding: 12px 48px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    background-image: linear-gradient(to left, var(--color-brand), var(--color-brand-dark));
+}
+
+.quem-somos{
+   padding-top: var(--space-lg);
+   padding-bottom: var(--space-lg);
+}
+
+.quem-somos .container{
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.missao{
+    background-image: url(../img/bg_missao.webp);
+    background-size: cover;
+    background-position: center;
+    padding: var(--space-lg) 0;
+    text-align: center;
+}
+
+.missao p {
+    margin-top: 5px;
+}
+
+.artistas{
+    padding: var(--space-lg) 0;
+}
+
+.artistas p {
+    max-width: 540px;
+}
+
+.container-artistas{
+    display: flex;
+    column-gap: var(--space-sm);
+}
+
+.container-artistas figure {
+    position: relative; /*servindo de referência para o position absolute*/
+}
+.container-artistas img {
+    border-radius: 5px;
+}
+
+.container-artistas figcaption{
+    background-color: var(--color-brand);
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+
+    /*Posição em relação ao elemento pai (DESDE QUE ELE TENHA POSITION)*/
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    
+}
+
+.agende {
+    background-image: url(../img/bg_agende.webp);
+    background-size: cover;
+    background-position: right;
+    padding: var(--space-lg) 0;
+    
+}
+
+.agende p{
+    margin-top: 0;
+    max-width: 736px;
+}
+
+.depoimentos{
+    padding: var(--space-lg) 0;
+    text-align: center;
+}
+
+.depoimento p{
+    font-size: 20px;
+    font-style: italic;
+}
+
+.depoimento span{
+    color: var(--color-brand);
+    font-size: 14px;
+}
+
+.fale-conosco{
+    background-color: #000000;
+    padding: var(--space-lg) 0;
+   
+}
+
+.fale-conosco .container{
+    display: flex;
+    align-items: center;
+   
+}
+
+.fale-conosco ul{
+    color: var(--text);
+    list-style-position: inside;
+   
+}
+
+.fale-conosco li{
+    margin-bottom: 5px;
+}
+
+.footer {
+    padding: 48px 0;
+}
+
+.footer .container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.endereco h3{
+    font-size: 18px;
+}
+
+.endereco p{
+    margin-top: 0;
+    font-size: 14px;
+}
+
+.links{
+    margin-top: 3px;
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 12px;
+}
+
+
+@media (max-width: 960px){
+
+    :root{
+        --space-lg: 64px;
+    }
+
+    .barra{
+        width: 40px;
+        height: 3px;
+        background-color: #ffffff;
+        margin-bottom: 3px;
+    }
+
+    .menu{
+        /*display: none;*/
+        width: 100%;
+        height: 100vh;
+        background-color: #000000;
+        position: absolute;
+        top: 100px;
+        left: 0;
+        flex-direction: column;
+    }
+
+    .menu a{
+        padding: 36px 12px;
+        border-bottom: 3px solid var(--color-brand-light);
+    }
+
+    .hero{
+        height: 600px;
+    }
+
+    .hero h1{
+        font-size: 40px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    h2{
+        font-size: 32px;
+    }
+
+    .quem-somos .container{
+        flex-direction: column;
+
+    }
+
+    .img-quem-somos{
+        width: 100%;
+    }
+
+    .img-quem-somos img{
+        width: 100%;
+        height: 312px;
+        object-fit: cover;
+        object-position: bottom;
+    }
+
+    .container-artistas{
+        /*gera uma barra de rolagem se necessário*/
+        overflow-x: auto; /*provisório*/
+    }
+
+    .depoimentos p{
+        font-size: 18px;
+    }
+    
+    .fale-conosco .container{
+        flex-direction: column;
+    }
+
+    .mapa, .mapa iframe{
+        width: 100%;
+    }
+
+    .footer .container{
+        flex-direction: column;
+    }
+
+    .links {
+        justify-content: flex-start;
+    }
+
+}
